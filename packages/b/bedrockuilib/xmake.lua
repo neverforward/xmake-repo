@@ -5,6 +5,7 @@ package("bedrockuilib")
 
     add_urls("https://github.com/neverforward/BedrockUILib.git", {alias = "git"})
     add_versions("git:26.60.1", "579935015c1d2e2d36b4a5fb8d2b389342958aa8")
+    add_versions("git:26.60.2", "51085e256b42bce14eebc16fdf408f9c1e2788f1")
 
     add_configs("target_type", {default = "client", values = {"client"}})
 
